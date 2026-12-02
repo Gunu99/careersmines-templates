@@ -92,40 +92,6 @@ a:hover { color: var(--teal-deep); }
 
 .nav a:hover { color: var(--teal-bright); }
 
-/* START: BLACKFRIDAY30 promo. Delete this block after 1 Dec 2026. */
-.promo {
-  background:
-    radial-gradient(circle at 10% 0%, rgba(108, 195, 183, 0.28), transparent 45%),
-    var(--promo);
-  color: #e9f4f2;
-}
-
-.promo .wrap {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem 1.5rem;
-  padding: 0.85rem 0;
-}
-
-.promo p { margin: 0; font-size: 0.98rem; }
-
-.promo strong { color: var(--promo-gold); font-weight: 700; }
-
-.promo-code {
-  display: inline-block;
-  margin-left: 0.35rem;
-  padding: 0.15rem 0.5rem;
-  border: 1px dashed var(--promo-gold);
-  border-radius: 6px;
-  color: var(--promo-gold);
-  font-family: ui-monospace, "Cascadia Code", Menlo, monospace;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-/* END: BLACKFRIDAY30 promo */
-
 /* Hero */
 .hero {
   padding: 3.4rem 0 2.4rem;

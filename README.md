@@ -8,12 +8,6 @@ Free and premium **Excel**, **Google Sheets** and **LibreOffice** spreadsheet te
 
 This repository is a public showcase. Checkout, payments and file downloads happen on Gumroad. Every paid template also has a free Lite version.
 
-<!-- START: BLACKFRIDAY30 promo. Remove this section after 1 Dec 2026. -->
-## Black Friday — 30% off through 1 December 2026
-
-Use code **`BLACKFRIDAY30`** at checkout on any paid template. The offer ends 1 December 2026.
-<!-- END: BLACKFRIDAY30 promo -->
-
 ## Templates
 
 ### Student OS — from $9
